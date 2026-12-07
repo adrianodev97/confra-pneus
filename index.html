@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confra do Pneus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;800&display=swap">
+<style>
+/* VOICE occasion: festa de fim de ano do time, calorosa e bem-humorada
+   IDEA um pneu deitado virando churrasqueira, com a lateral gravada como a de um pneu de verdade
+   PICTURE a churrasqueira-pneu com espetos, pão de alho na grelha e fumaça subindo
+   COLOUR noite de carvão #15110e, brasa #ff6a2b, borracha #2b2622, verde do vinagrete #7cc55a
+   TYPE Archivo Black (letra de lateral de pneu) + Archivo
+   LAYOUT ilustração larga no topo, título e data embaixo; depois blocos em duas colunas; no celular tudo empilha */
+:root{color-scheme:dark;--bg:#15110e;--ink:#f6efe6;--mute:#c9bcae;--rub:#2b2622;--line:#3a332d;--ember:#ff6a2b;--leaf:#7cc55a;--gold:#f1b04c}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1100px;margin:0 auto}
+h1,h2{font-family:"Archivo Black",Archivo,sans-serif;font-weight:400;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,8vw,88px)}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:14px}
+p{margin:0 0 12px;max-width:62ch}
+.hero{background:radial-gradient(120% 80% at 50% 0%,#2a1a10 0%,var(--bg) 70%);padding-top:clamp(16px,3vw,36px)}
+.fig{position:relative;height:clamp(240px,40vw,400px)}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 40px;align-items:end;margin-top:8px}
+.lead{font-size:clamp(18px,2vw,21px);color:var(--mute);margin-top:14px}
+.when{background:var(--ember);color:#1b0d05;border-radius:14px;padding:16px 22px;text-align:center;white-space:nowrap}
+.when b{display:block;font-family:"Archivo Black",sans-serif;font-weight:400;font-size:clamp(40px,5vw,56px);line-height:1}
+.when span{display:block;font-weight:800;font-size:18px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{background:var(--rub);border:1px solid var(--line);border-radius:16px;padding:24px}
+.menu{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.menu li{display:grid;grid-template-columns:46px minmax(0,1fr);gap:14px;align-items:center}
+.menu svg{width:46px;height:46px}
+.menu b{display:block;font-size:19px}
+.menu small{color:var(--mute);font-size:15px}
+.tv{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:22px;align-items:center}
+.screen{aspect-ratio:4/3;background:#0b0907;border:10px solid #3d3631;border-radius:14px;display:grid;place-items:center;position:relative;box-shadow:inset 0 0 40px #ff6a2b33}
+.screen q{font-family:"Archivo Black",sans-serif;font-size:clamp(26px,3.4vw,34px);color:var(--gold);quotes:none}
+.screen::after{content:"";position:absolute;left:50%;bottom:-24px;width:60px;height:12px;margin-left:-30px;background:#3d3631;border-radius:0 0 8px 8px}
+.names{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 16px;padding:0;list-style:none}
+.names li{background:var(--bg);border:1px dashed #6b5f54;border-radius:999px;padding:8px 16px;font-weight:600}
+.names li::before{content:"?";color:var(--ember);font-weight:800;margin-right:8px}
+.fun{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.fun span{background:var(--bg);border-radius:10px;padding:8px 14px;font-weight:600}
+.honor{background:var(--ember);color:#1b0d05}
+.honor .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+.honor p{color:#2b1307}
+.trophy{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.trophy svg{width:min(28%,120px);height:auto}
+footer{text-align:center;color:var(--mute);font-size:15px}
+footer b{color:var(--ink)}
+.smoke{animation:rise 6s ease-in-out infinite}
+.smoke:nth-child(2){animation-delay:-2s}.smoke:nth-child(3){animation-delay:-4s}
+@keyframes rise{0%{transform:translateY(20px);opacity:0}30%{opacity:.35}100%{transform:translateY(-70px);opacity:0}}
+@media(prefers-reduced-motion:reduce){.smoke{animation:none;opacity:.25}}
+@media(max-width:720px){.grid,.honor .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.head{grid-template-columns:minmax(0,1fr)}.when{justify-self:start}.tv{grid-template-columns:minmax(0,1fr)}.screen{max-width:260px}}
+</style>
+</head>
+<body>
+<section class="band hero">
+  <div class="wrap">
+    <div class="fig" aria-hidden="true">
+      <svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMax meet">
+        <defs>
+          <radialGradient id="coal" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#ffb347"/><stop offset=".45" stop-color="#ff6a2b"/><stop offset="1" stop-color="#5a1c08"/></radialGradient>
+          <linearGradient id="side" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2f2925"/><stop offset="1" stop-color="#141110"/></linearGradient>
+          <clipPath id="sideClip"><path d="M70 262 L70 332 A230 62 0 0 0 530 332 L530 262 A230 62 0 0 1 70 262 Z"/></clipPath>
+          <clipPath id="holeClip"><ellipse cx="300" cy="262" rx="158" ry="40"/></clipPath>
+          <path id="arc" d="M120 312 A200 50 0 0 0 480 312"/>
+          <g id="cube"><rect x="-11" y="-10" width="22" height="20" rx="5" fill="#8b3a1e"/><rect x="-11" y="-10" width="22" height="6" rx="3" fill="#f0cfae"/><rect x="-11" y="4" width="22" height="6" rx="3" fill="#5e230f"/></g>
+        </defs>
+        <ellipse cx="300" cy="356" rx="270" ry="34" fill="#000" opacity=".45"/>
+        <g opacity=".9">
+          <path class="smoke" d="M230 210 C210 180 250 160 230 130 C215 108 240 90 232 70" fill="none" stroke="#d9cfc4" stroke-width="14" stroke-linecap="round" opacity=".3"/>
+          <path class="smoke" d="M310 205 C330 175 290 150 312 120 C330 96 300 80 310 56" fill="none" stroke="#d9cfc4" stroke-width="16" stroke-linecap="round" opacity=".3"/>
+          <path class="smoke" d="M380 212 C400 186 368 164 386 136 C400 114 378 98 384 80" fill="none" stroke="#d9cfc4" stroke-width="12" stroke-linecap="round" opacity=".3"/>
+        </g>
+        <path d="M70 262 L70 332 A230 62 0 0 0 530 332 L530 262 A230 62 0 0 1 70 262 Z" fill="url(#side)"/>
+        <g clip-path="url(#sideClip)" id="tread"></g>
+        <text font-family="Archivo Black, sans-serif" font-size="17" fill="#4a423b" letter-spacing="2"><textPath href="#arc" startOffset="50%" text-anchor="middle">PNEUS · CONFRA 2026 · 10/12</textPath></text>
+        <ellipse cx="300" cy="262" rx="230" ry="62" fill="#2b2622"/>
+        <ellipse cx="300" cy="262" rx="230" ry="62" fill="none" stroke="#4a423b" stroke-width="2"/>
+        <ellipse cx="300" cy="262" rx="180" ry="47" fill="#1d1916"/>
+        <ellipse cx="300" cy="262" rx="158" ry="40" fill="url(#coal)"/>
+        <g clip-path="url(#holeClip)" stroke="#a49d96" stroke-width="2.5" id="grate"></g>
+        <ellipse cx="300" cy="262" rx="158" ry="40" fill="none" stroke="#bdb6ae" stroke-width="3"/>
+        <g id="skewers"></g>
+        <g transform="translate(398 266) rotate(-6)">
+          <ellipse rx="36" ry="13" fill="#d99a3e"/><ellipse rx="30" ry="9" cy="-3" fill="#f1c26b"/>
+          <circle cx="-14" cy="-4" r="2.2" fill="#3f7d2a"/><circle cx="2" cy="-6" r="2" fill="#3f7d2a"/><circle cx="16" cy="-2" r="2.2" fill="#3f7d2a"/>
+          <path d="M-20 -1 h40" stroke="#b8792a" stroke-width="2"/>
+        </g>
+        <g transform="translate(540 340)">
+          <ellipse cx="0" cy="12" rx="46" ry="9" fill="#000" opacity=".4"/>
+          <path d="M-44 -8 Q-40 22 0 24 Q40 22 44 -8 Z" fill="#f6efe6"/>
+          <ellipse cx="0" cy="-8" rx="44" ry="10" fill="#e4dbd0"/>
+          <ellipse cx="0" cy="-7" rx="38" ry="7" fill="#c93a2b"/>
+          <g id="vin"></g>
+        </g>
+      </svg>
+    </div>
+    <div class="head">
+      <div>
+        <h1>Confra do Pneus</h1>
+        <p class="lead">Fim de ano do time com brasa acesa, jogo na mesa, amigo oculto e a retrospectiva mais injusta de 2026. Chega com fome.</p>
+        <p class="lead" style="color:var(--ink);font-weight:600;margin-top:4px">Aqui mesmo, na Prolog. O time inteiro já está confirmado.</p>
+      </div>
+      <div class="when"><span>Quinta-feira</span><b>10/12</b><span>a partir das 19:30</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap grid">
+    <div class="card">
+      <h2>Na grelha</h2>
+      <ul class="menu">
+        <li><svg viewBox="0 0 46 46"><circle cx="23" cy="23" r="22" fill="#3a2a20"/><line x1="8" y1="36" x2="38" y2="10" stroke="#bdb6ae" stroke-width="2"/><use href="#cube" transform="translate(15 29) scale(.7)"/><use href="#cube" transform="translate(24 21) scale(.7)"/><use href="#cube" transform="translate(32 14) scale(.7)"/></svg><div><b>Churrasco</b><small>Espeto saindo direto da brasa a noite toda</small></div></li>
+        <li><svg viewBox="0 0 46 46"><circle cx="23" cy="23" r="22" fill="#2a3320"/><path d="M8 22 Q10 38 23 38 Q36 38 38 22 Z" fill="#f6efe6"/><ellipse cx="23" cy="22" rx="15" ry="4" fill="#c93a2b"/><circle cx="17" cy="21" r="2" fill="#7cc55a"/><circle cx="26" cy="23" r="2" fill="#f6efe6"/><circle cx="30" cy="21" r="2" fill="#7cc55a"/></svg><div><b>Vinagrete</b><small>Tomate, cebola, pimentão e cheiro-verde</small></div></li>
+        <li><svg viewBox="0 0 46 46"><circle cx="23" cy="23" r="22" fill="#3a3020"/><ellipse cx="23" cy="24" rx="15" ry="8" fill="#d99a3e"/><ellipse cx="23" cy="22" rx="12" ry="5" fill="#f1c26b"/><circle cx="18" cy="21" r="1.6" fill="#3f7d2a"/><circle cx="25" cy="20" r="1.6" fill="#3f7d2a"/><circle cx="29" cy="23" r="1.6" fill="#3f7d2a"/></svg><div><b>Pão de alho</b><small>Aquele que some antes da carne ficar pronta</small></div></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>Na TV: retrô “Lá ele”</h2>
+      <div class="tv">
+        <div class="screen"><q>Lá ele</q></div>
+        <div>
+          <p>As frases “Lá ele” que marcaram o ano, uma por uma na telona, como retrospectiva de 2026.</p>
+          <p>Cada uma vem com autor e contexto. Direito de defesa garantido, absolvição não.</p>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Amigo oculto</h2>
+      <p>O sorteio ainda vai rolar. Quem participa:</p>
+      <ul class="names" id="names"></ul>
+      <p>Entra no sorteio pelo link abaixo. Depois do sorteio, cada um recebe em segredo o nome de quem vai presentear. Traz o presente embrulhado.</p>
+      <p><a href="https://app-sorteos.com/pt/sorteio-amigo-secreto/5bJ5VSwAQnOI/join" style="display:inline-block;background:var(--ember);color:#1b0d05;font-weight:800;text-decoration:none;border-radius:10px;padding:12px 20px;min-height:44px">Entrar no sorteio</a></p>
+    </div>
+    <div class="card">
+      <h2>Pra quem quiser</h2>
+      <p>Mesa de boardgames montada e a sinuquinha liberada a noite toda. Desafio de sinuca entre devs é incentivado, revanche também.</p>
+      <div class="fun"><span>Boardgames</span><span>Sinuquinha</span><span>Revanche</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band honor">
+  <div class="wrap">
+    <div>
+      <h2>Homenagem ao time</h2>
+      <p>2026 foi rodado com força. Teremos um momento pra reconhecer o time e cada pessoa que fez a roda girar.</p>
+      <p>O que vai ser, ninguém sabe ainda. Só sabe que todo mundo leva alguma coisa pra casa.</p>
+    </div>
+    <div class="trophy" id="trophies" aria-hidden="true"></div>
+  </div>
+</section>
+
+<footer class="band">
+  <p><b>Confra do Pneus</b>, quinta-feira, 10 de dezembro, a partir das 19:30, na Prolog.</p>
+  <p>Todo mundo vai. Só falta trazer o presente do amigo oculto.</p>
+</footer>
+
+<script>
+{
+  const people=["Bea","Nicolas","Jeh","Gabi","Sagaz","Xico","Maicon","Adriano","Jan"];
+  document.getElementById("names").innerHTML=people.map(n=>`<li>${n}</li>`).join("");
+
+  const ns="http://www.w3.org/2000/svg";
+  const tread=document.getElementById("tread");
+  let t="";
+  for(let i=0;i<=24;i++){
+    const a=Math.PI*(i/24);
+    const x=300-230*Math.cos(a);
+    const w=8+10*Math.sin(a);
+    t+=`<path d="M${x-w} 270 l${w} 14 l-${w} 14 l${w} 14 l-${w} 14 l${w} 14" fill="none" stroke="#3b3430" stroke-width="${3+3*Math.sin(a)}" stroke-linejoin="round"/>`;
+  }
+  tread.innerHTML=t;
+
+  const grate=document.getElementById("grate");
+  let g="";
+  for(let x=150;x<=450;x+=16)g+=`<line x1="${x}" y1="215" x2="${x}" y2="310"/>`;
+  grate.innerHTML=g;
+
+  const sk=document.getElementById("skewers");
+  const rows=[[188,252,-8],[248,268,-4],[300,248,-10]];
+  sk.innerHTML=rows.map(([x,y,r])=>{
+    let c=`<g transform="translate(${x} ${y}) rotate(${r})"><line x1="-20" y1="0" x2="120" y2="0" stroke="#d8d2cb" stroke-width="3"/><circle cx="-22" cy="0" r="4" fill="#7a5a3a"/>`;
+    for(let i=0;i<4;i++)c+=`<use href="#cube" x="${i*26+4}" y="0"/>`;
+    return c+"</g>";
+  }).join("");
+
+  const vin=document.getElementById("vin");
+  let s=7,v="";
+  const rnd=()=>(s=s*16807%2147483647)/2147483647;
+  for(let i=0;i<16;i++){
+    const col=["#7cc55a","#f6efe6","#e8d36a"][i%3];
+    v+=`<circle cx="${(rnd()*64-32).toFixed(1)}" cy="${(rnd()*9-11).toFixed(1)}" r="2.4" fill="${col}"/>`;
+  }
+  vin.innerHTML=v;
+
+  const tro=document.getElementById("trophies");
+  const cup=(c)=>`<svg viewBox="0 0 100 130"><ellipse cx="50" cy="122" rx="34" ry="6" fill="#0003"/><rect x="26" y="104" width="48" height="16" rx="3" fill="#1b0d05"/><rect x="44" y="76" width="12" height="30" fill="${c}"/><path d="M20 14 h60 v18 a30 34 0 0 1 -60 0 Z" fill="${c}"/><path d="M20 22 h-10 a10 12 0 0 0 12 22 M80 22 h10 a10 12 0 0 1 -12 22" fill="none" stroke="${c}" stroke-width="6"/><circle cx="50" cy="38" r="15" fill="#1b0d05"/><circle cx="50" cy="38" r="7" fill="${c}"/><path d="M28 20 v16" stroke="#fff6" stroke-width="5" stroke-linecap="round"/></svg>`;
+  tro.innerHTML=[ "#c9c2b8","#ffd36b","#c98a4b"].map(cup).join("");
+}
+</script>
+</body>
+</html>
